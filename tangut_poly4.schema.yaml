@@ -8,8 +8,6 @@ schema:
   author:
     - polyhedron	<biopolyhedron@gmail.com> 
     - Lely	<fourseasons4ji@gmail.com>
-  dependencies:
-    - tangut_stroke
   description: |
     使用說明
     本輸入法由Polyhedron改編自李範文《夏漢字典》的四角号碼索引，詳見字典文件註釋。偏旁編碼以'p'開頭。
@@ -39,7 +37,6 @@ engine:
     - fallback_segmentor
   translators:
     - punct_translator
-    - reverse_lookup_translator
     - table_translator
 
 menu:
@@ -60,12 +57,6 @@ translator:
   enable_charset_filter: true
   enable_user_dict: true
   spelling_hint: 8
- 
-reverse_lookup:
-  dictionary: tangut_stroke
-  prefix: "`"
-  suffix: "'"
-  tips: "【筆畫】"
  
 key_binder:
   import_preset: default
